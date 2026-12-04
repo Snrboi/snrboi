@@ -1,31 +1,36 @@
-# Hi there, I'm Emeto Golden 👋
+# Hi, I'm Emeto Golden 👋
 
-## 🚀 About Me
-I'm an **AI Native Engineer in Training** from Nigeria and a proud **Learn2Earn x Talent Nation Fellow**.
+### Aspiring AI Engineer | Python Developer | Backend Development | LLM Applications
 
-I believe in learning publicly, building consistently, and documenting my journey one commit at a time.
+I'm an AI Native Engineer in Training and Learn2Earn Fellow from Nigeria, focused on building practical software and AI-powered applications.
 
-## 🌱 Currently Learning
-- Python
-- Data Structures & Algorithms
-- Backend Development
-- AI Engineering Fundamentals
+I'm developing my skills through hands-on projects, collaborative engineering, and continuous learning.
 
-## 🛠️ Tech Stack
-- HTML
-- CSS
-- JavaScript
-- Git & GitHub
-- Python (Starting Soon)
+## What I'm Working With
 
-## 🎯 Goals for 2026
-- Build projects consistently
-- Document my learning journey
-- Contribute to open source
-- Become a job-ready software engineer
-- Build AI-powered applications
+- **Programming:** Python, JavaScript, TypeScript
+- **Backend Development:** FastAPI, REST APIs, HTTPX
+- **Databases:** PostgreSQL, SQL
+- **AI Engineering:** LLM API Integration, Prompt Engineering
+- **Developer Tools:** Git, GitHub, Docker
 
-## 📫 Connect With Me
-- LinkedIn: www.linkedin.com/in/emeto-golden-956938375
+## Projects
 
-> "Small commits every day lead to big transformations."
+- **Harbour:** Collaborative capstone focused on building a production-style AI knowledge service.
+- **Inbox Triage Assistant:** An AI-powered email classification and reply-drafting application. Currently in development.
+- **Library Loans API:** Team-built library management API. Core development completed; deployment pending.
+- **Sky Watch Dashboard:** Full-stack application for tracking the International Space Station and exploring weather and space-related information.
+- **AIOS:** Personal Python project evolving as I develop my software engineering skills.
+
+## Currently Learning
+
+- Advanced Python and software engineering fundamentals
+- Backend architecture and API development
+- LLM application development and evaluation
+- Reliable AI application design
+
+## Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/emeto-golden-956938375/)
+
+I'm committed to learning by building, documenting what I learn, and improving through practical engineering experience.
